@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# PyTorch 2.11 with CUDA 12.8 for the NVIDIA driver used by this project.
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+torchaudio==2.11.0+cu128
+
+# GPU diagnostics and tests.
+nvidia-ml-py==13.620.70
+pytest==9.2.0

@@ -1,0 +1,107 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Test and coverage reports
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs, temporary files, and process state
+*.log
+*.tmp
+*.temp
+*.pid
+*.seed
+*.swp
+*.swo
+~$*
+
+# Downloaded datasets (keep documentation/placeholders if added)
+/datasets/*
+!/datasets/README.md
+!/datasets/.gitkeep
+
+# Generated experiments, reconstructions, and exports
+/outputs/*
+!/outputs/README.md
+!/outputs/.gitkeep
+/runs/
+/wandb/
+/mlruns/
+/checkpoints/
+
+# Model weights and large generated arrays
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.npy
+*.npz
+
+# Native/CUDA extension build products
+*.so
+*.pyd
+*.dll
+*.dylib
+*.o
+*.a
+*.lib
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# LaTeX report intermediates (do not ignore PDFs or source documents)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
